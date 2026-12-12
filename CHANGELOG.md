@@ -1,5 +1,13 @@
 # Changelog
 
+## [1.0.4](https://github.com/OscillateLabsLLC/skill-musicassistant/compare/v1.0.3...v1.0.4) (2026-12-12)
+
+
+### Bug Fixes
+
+* **deps:** lock filelock 4.x for Python 3.11+ (3.10 resolves 4.1.0) ([96c88a3](https://github.com/OscillateLabsLLC/skill-musicassistant/commit/96c88a33701cb1ccd489ebccbb8f80bac6e7da3e))
+* **deps:** lock filelock 4.x for Python 3.11+ (Python 3.10 stays supported) ([d98ba3f](https://github.com/OscillateLabsLLC/skill-musicassistant/commit/d98ba3f39674bb0f0ea3eec2cb38b61ef97158a8))
+
 ## [1.0.3](https://github.com/OscillateLabsLLC/skill-musicassistant/compare/v1.0.2...v1.0.3) (2026-11-06)
 
 
